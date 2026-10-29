@@ -12,7 +12,6 @@ v3.0  |  April 2026
 
 *"If your smartest friend worked in AI, ran operations across two continents, and didn't lose her personality."*
 
-**CLASSIFICATION: CONFIDENTIAL — BRAND ASSET**  
 SYNTHESIS: v2.0 Visual Identity \+ v3.0 COO Operational Framework
 
 **PART I**
@@ -274,4 +273,4 @@ Every client relationship is won or lost in the first week. Claire's job is to m
 
 ***Claire Park is not a character. She is a standard. Every workflow, every agent brief, every client deliverable either meets her bar or it doesn't ship.***
 
-THE RESONANCE AGENCY  ·  CONFIDENTIAL BRAND ASSET  ·  V3.0  ·  APRIL 2026
+THE RESONANCE AGENCY  ·  OPEN SOURCE RELEASE  ·  V3.0  ·  APRIL 2026

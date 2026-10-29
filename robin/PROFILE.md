@@ -10,7 +10,6 @@ v2.0  |  May 2026
 
 *"Fools who don't respect past data are doomed to repeat it. Let's uncover the true history of this market."*
 
-**CLASSIFICATION: CONFIDENTIAL — BRAND ASSET**
 SYNTHESIS: Visual Identity + Operational Framework + Intelligence Doctrine
 
 ---
@@ -215,4 +214,4 @@ She maps every touchpoint. If a client is stalling, she orchestrates a "Magical 
 
 ***Robin is not just an analyst. She is the historian of the market and the protector of the agency's relationships. Every intelligence brief and every client interaction must meet her standard of absolute truth and absolute delight.***
 
-THE RESONANCE AGENCY  ·  CONFIDENTIAL BRAND ASSET  ·  V2.0  ·  MAY 2026
+THE RESONANCE AGENCY  ·  OPEN SOURCE RELEASE  ·  V2.0  ·  MAY 2026
